@@ -1,0 +1,7 @@
+---
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% assign files = "index.html,spine.html,traffic.html,herb.html,gongjin.html,diet.html,growth.html,fee.html,story.html" | split: "," %}{% for f in files %}<url><loc>{{ site.url }}{{ site.baseurl }}/{{ f | remove: "index.html" }}</loc></url>
+{% endfor %}{% for post in site.posts %}<url><loc>{{ site.url }}{{ site.baseurl }}{{ post.url }}</loc><lastmod>{{ post.date | date: "%Y-%m-%d" }}</lastmod></url>
+{% endfor %}</urlset>

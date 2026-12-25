@@ -1,0 +1,7 @@
+title: 문산해나무한의원
+url: https://munsansuntree.github.io
+baseurl: /suntree
+timezone: Asia/Seoul
+future: true
+permalink: /posts/:year:month:day-:title.html
+exclude: [README.md]
